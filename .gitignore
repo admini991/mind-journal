@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+client/dist-cvm/
+server/dist/
+*.tsbuildinfo
+
+# Local data — NEVER commit. The journal database and any exported entries
+# must stay on the owner's machine/space only.
+app.db
+app.db-shm
+app.db-wal
+*.db
+data/
+exports/
+
+# Secrets and environment
+.env
+.env.*
+*.key
+*.pem
+credentials*
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
